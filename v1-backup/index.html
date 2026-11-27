@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="صفحة تجريبية لعرض المنتج وتقديم طلب بسيط — مصممة بنظام Material Design 3.">
+  <title>منتجك — اطلب الآن</title>
+  <script>
+    // Apply the saved theme before first paint to avoid a flash.
+    try {
+      var saved = localStorage.getItem('md3-theme');
+      document.documentElement.dataset.theme =
+        (saved === 'light' || saved === 'dark')
+          ? saved
+          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) {
+      document.documentElement.dataset.theme = 'light';
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="app-bar">
+    <div class="app-bar__inner">
+      <a class="brand" href="#home" aria-label="منتجك — الصفحة الرئيسية">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4Zm0 2.2 6 3V12c0 3.9-2.5 7.3-6 8-3.5-.7-6-4.1-6-8V7.2l6-3Z"/></svg>
+        </span>
+        <span class="brand__name">منتجك</span>
+      </a>
+
+      <nav class="nav" aria-label="الروابط الرئيسية">
+        <a href="#details">التفاصيل</a>
+        <a href="#gallery">المعرض</a>
+        <a href="#order">الطلب</a>
+      </nav>
+
+      <div class="app-bar__actions">
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="تبديل المظهر الداكن" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.3A8.5 8.5 0 0 1 8.7 4a8.5 8.5 0 1 0 11.3 11.3Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0-5h0v2h0V2Zm0 18v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>
+        </button>
+        <a class="button button--filled button--compact" href="#order">اطلب الآن</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <p class="eyebrow reveal" style="--reveal-order:0">جودة تُطلب بثقة</p>
+        <h1 class="headline-large reveal" id="hero-title" style="--reveal-order:1">منتجك<span class="accent"> تفاصيل تستحق الالتفات</span></h1>
+        <p class="body-large reveal" style="--reveal-order:2">تصميم عملي، حضور واضح، وتجربة سهلة من أول نظرة إلى لحظة الطلب. استعرض الصور والفيديو، ثم أرسل طلبك في خطوات قليلة.</p>
+        <div class="button-row reveal" style="--reveal-order:3">
+          <a class="button button--filled" href="#order">اطلب الآن</a>
+          <a class="button button--outlined" href="#gallery">شاهد المنتج</a>
+        </div>
+        <ul class="hero__proof reveal" style="--reveal-order:4" aria-label="مزايا مختصرة">
+          <li><span aria-hidden="true">✓</span> وصف واضح</li>
+          <li><span aria-hidden="true">✓</span> صور من زوايا متعددة</li>
+          <li><span aria-hidden="true">✓</span> طلب سريع</li>
+        </ul>
+      </div>
+
+      <div class="hero__media reveal" style="--reveal-order:2" aria-label="صور المنتج">
+        <figure class="hero__main"><img src="assets/images/p1.jpg" alt="صورة المنتج من الأمام" width="960" height="1280" fetchpriority="high"></figure>
+        <figure class="hero__side hero__side--top"><img src="assets/images/p2.jpg" alt="صورة أخرى للمنتج" width="1204" height="1600" loading="lazy"></figure>
+        <figure class="hero__side hero__side--bottom"><img src="assets/images/p3.jpg" alt="تفصيل من المنتج" width="960" height="1280" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- Value strip -->
+    <section class="section section--tight" aria-label="ما يميز المنتج">
+      <ul class="value-strip">
+        <li class="reveal"><span class="value-strip__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 2 8 4v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-4Zm0 2.2L6 7.1V12c0 3.6 2.4 6.6 6 7.8 3.6-1.2 6-4.2 6-7.8V7.1l-6-2.9Z"/></svg></span><span><strong>جودة موثوقة</strong><small>اهتمام بالتفاصيل في كل صورة</small></span></li>
+        <li class="reveal" style="--reveal-order:1"><span class="value-strip__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h11v9H3V6Zm12 3h3.5l2.5 3v3h-6V9ZM7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Z"/></svg></span><span><strong>توصيل منظّم</strong><small>خطوات طلب واضحة ومختصرة</small></span></li>
+        <li class="reveal" style="--reveal-order:2"><span class="value-strip__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Zm-2 17h4v3h-4v-3Z"/></svg></span><span><strong>فكرة مدروسة</strong><small>حلول تناسب الاستخدام اليومي</small></span></li>
+      </ul>
+    </section>
+
+    <!-- Details -->
+    <section class="section" id="details" aria-labelledby="details-title">
+      <div class="section__heading reveal">
+        <p class="eyebrow">التفاصيل</p>
+        <h2 class="headline-medium" id="details-title">ليش تختاره؟</h2>
+        <p class="body-large">اخترنا عرض المنتج من زوايا مختلفة عشان تقدر تتخيله قبل ما تطلبه.</p>
+      </div>
+      <ul class="benefits">
+        <li class="benefit reveal"><span class="benefit__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4Z"/></svg></span><div><h3 class="title-medium">حضور واضح</h3><p class="body-medium">شكل متناسق يظهر في كل الصور دون مبالغة.</p></div></li>
+        <li class="benefit reveal" style="--reveal-order:1"><span class="benefit__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3Zm0 5.5 6.2 10.5H5.8L12 8.5Z"/></svg></span><div><h3 class="title-medium">جودة مُدركة</h3><p class="body-medium">الصور تعطيك فكرة صادقة عن الشكل والتفاصيل.</p></div></li>
+        <li class="benefit reveal" style="--reveal-order:2"><span class="benefit__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/></svg></span><div><h3 class="title-medium">عرض مرن</h3><p class="body-medium">تقدر تتصفح المعرض أفقياً أو تفتح الصور بالحجم الكامل.</p></div></li>
+        <li class="benefit reveal" style="--reveal-order:3"><span class="benefit__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5h-2v5l4 2 1-1.7-3-1.8V7Z"/></svg></span><div><h3 class="title-medium">طلب بسيط</h3><p class="body-medium">بيانات قليلة وخطوة واحدة للتأكيد.</p></div></li>
+      </ul>
+    </section>
+
+    <!-- Gallery carousel -->
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="section__heading section__heading--row reveal">
+        <div>
+          <p class="eyebrow">المعرض</p>
+          <h2 class="headline-medium" id="gallery-title">شوف المنتج من كل زاوية</h2>
+        </div>
+        <div class="carousel__controls">
+          <span class="carousel__counter" id="gallery-counter" aria-live="polite">١ / ٩</span>
+          <button class="icon-button" id="gallery-prev" type="button" aria-label="الصورة السابقة">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3 8 12l6.7 6.7 1.4-1.4L10.8 12l5.3-5.3-1.4-1.4Z"/></svg>
+          </button>
+          <button class="icon-button" id="gallery-next" type="button" aria-label="الصورة التالية">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.3 5.3 7.9 6.7 13.2 12l-5.3 5.3 1.4 1.4L16 12 9.3 5.3Z"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="carousel" id="gallery-track" role="group" aria-label="معرض صور المنتج" tabindex="0">
+        <figure class="carousel__item"><img src="assets/images/p1.jpg" alt="صورة المنتج رقم ١" width="960" height="1280" loading="lazy"><figcaption class="title-small">١ — نظرة عامة</figcaption></figure>
+        <figure class="carousel__item"><img src="assets/images/p2.jpg" alt="صورة المنتج رقم ٢" width="1204" height="1600" loading="lazy"><figcaption class="title-small">٢ — زاوية ثانية</figcaption></figure>
+        <figure class="carousel__item"><img src="assets/images/p3.jpg" alt="صورة المنتج رقم ٣" width="960" height="1280" loading="lazy"><figcaption class="title-small">٣ — تفصيل إضافي</figcaption></figure>
+        <figure class="carousel__item"><img src="assets/images/p4.jpg" alt="صورة المنتج رقم ٤" width="960" height="1280" loading="lazy"><figcaption class="title-small">٤ — من زاوية أخرى</figcaption></figure>
+        <figure class="carousel__item"><img src="assets/images/p5.jpg" alt="صورة المنتج رقم ٥" width="960" height="1280" loading="lazy"><figcaption class="title-small">٥ — تفاصيل عن قرب</figcaption></figure>
+        <figure class="carousel__item"><img src="assets/images/p6.jpg" alt="صورة المنتج رقم ٦" width="960" height="1280" loading="lazy"><figcaption class="title-small">٦ — عرض كامل</figcaption></figure>
+        <figure class="carousel__item"><img src="assets/images/p7.jpg" alt="صورة المنتج رقم ٧" width="960" height="1280" loading="lazy"><figcaption class="title-small">٧ — زاوية جانبية</figcaption></figure>
+        <figure class="carousel__item"><img src="assets/images/p8.jpg" alt="صورة المنتج رقم ٨" width="960" height="1280" loading="lazy"><figcaption class="title-small">٨ — لمسة أخيرة</figcaption></figure>
+        <figure class="carousel__item"><img src="assets/images/p9.jpg" alt="صورة المنتج رقم ٩" width="960" height="1280" loading="lazy"><figcaption class="title-small">٩ — الصورة الأخيرة</figcaption></figure>
+      </div>
+      <p class="carousel__hint body-small">اسحب أفقياً أو استخدم الأسهم / زرار السهمين.</p>
+    </section>
+
+    <!-- Video -->
+    <section class="section section--tight" aria-labelledby="video-title">
+      <div class="section__heading reveal">
+        <p class="eyebrow">فيديو</p>
+        <h2 class="headline-medium" id="video-title">شوفه في الحركة</h2>
+      </div>
+      <figure class="video-block reveal">
+        <video controls preload="metadata" poster="assets/images/p2.jpg" aria-label="فيديو يعرض المنتج">
+          <source src="assets/video/product-video.mp4" type="video/mp4">
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+        <figcaption class="body-small">التقط الفيديو من الملف اللي بعته — قابل للاستبدال بأي مقطع أفضل.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Order -->
+    <section class="section" id="order" aria-labelledby="order-title">
+      <div class="order">
+        <div class="order__intro reveal">
+          <p class="eyebrow">اطلب الآن</p>
+          <h2 class="headline-medium" id="order-title">جاهز تطلب؟</h2>
+          <p class="body-large">اترك بياناتك وسنؤكد الطلب معاك. النموذج ده النسخة التجريبية: ما بيرسلش لخادم بعد.</p>
+          <p class="body-small order__note">المطلوب منها: الاسم ورقم الهاتف والكمية.</p>
+        </div>
+
+        <form class="order__form reveal" id="order-form" novalidate>
+          <div class="field">
+            <label for="customer-name">الاسم الكامل <span class="required" aria-hidden="true">*</span></label>
+            <input id="customer-name" name="name" type="text" autocomplete="name" placeholder="مثال: أحمد محمد" aria-describedby="name-error" required>
+            <p class="field__error" id="name-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="customer-phone">رقم الهاتف <span class="required" aria-hidden="true">*</span></label>
+            <input id="customer-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" aria-describedby="phone-hint phone-error" required>
+            <p class="field__hint" id="phone-hint">اكتب الرقم كما تستخدمه للتواصل، مع أو بدون رمز الدولة.</p>
+            <p class="field__error" id="phone-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="customer-qty">الكمية <span class="required" aria-hidden="true">*</span></label>
+            <input id="customer-qty" name="quantity" type="number" min="1" max="99" step="1" value="1" inputmode="numeric" aria-describedby="qty-error" required>
+            <p class="field__error" id="qty-error" hidden></p>
+          </div>
+
+          <div class="field field--full">
+            <label for="customer-notes">ملاحظات <span class="optional">(اختياري)</span></label>
+            <textarea id="customer-notes" name="notes" rows="3" placeholder="أي تفاصيل تهمك..." aria-describedby="notes-hint"></textarea>
+            <p class="field__hint" id="notes-hint">مثلاً: اللون المفضل أو وقت مناسب للتواصل.</p>
+          </div>
+
+          <div class="order__submit-row">
+            <button class="button button--filled" id="submit-order" type="submit">
+              <span class="spinner" aria-hidden="true" hidden></span>
+              <span class="submit-label">إرسال الطلب</span>
+            </button>
+            <p class="body-small">لن نشارك بياناتك مع أي طرف.</p>
+          </div>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <a class="brand" href="#home"><span class="brand__name">منتجك</span></a>
+      <nav class="footer__nav" aria-label="روابط التذييل">
+        <a href="#details">التفاصيل</a>
+        <a href="#gallery">المعرض</a>
+        <a href="#order">الطلب</a>
+      </nav>
+      <p class="body-small">صفحة تجريبية — استبدل النصوص والبيانات بالفعلية قبل النشر.</p>
+    </div>
+  </footer>
+</body>
+</html>

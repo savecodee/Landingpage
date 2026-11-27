@@ -2,7 +2,10 @@
 
 > صفحة عرض وطلب (landing page) احترافية، RTL، مستوحاة من Material Design 3 — تصميم Editorial مع أنيميشن متغير مع السكرول.
 
-**[👁️ عرض توضيحي مباشر](https://savecodee.github.io/Landingpage/)** · **[📦 المستودع](https://github.com/savecodee/Landingpage)**
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-savecodee.github.io%2FLandingpage-ff7a55?style=for-the-badge)](https://savecodee.github.io/Landingpage/)
+[![GitHub](https://img.shields.io/badge/GitHub-savecodee%2FLandingpage-181717?style=for-the-badge&logo=github)](https://github.com/savecodee/Landingpage)
+
+![معاينة الصفحة](https://image.thum.io/get/width/1200/crop/900/noanimate/https://savecodee.github.io/Landingpage/)
 
 ---
 

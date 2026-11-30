@@ -19,7 +19,7 @@ function WA(t){window.open('https://wa.me/201064177487?text='+encodeURIComponent
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.15});
 document.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
 function send(msg){var n=g('n').value,p=g('p').value;if(!n||!/^01\d{9}$/.test(p)){alert('اكتب الاسم ورقم موبايل صحيح');return}WA(msg+'\nالاسم: '+n+'\nالموبايل: '+p+'\nالتفاصيل: '+(g('a')?g('a').value:''))}
-</script><script>var W=240,M=6,CN='بيج';function f(n){return AR(Math.round(n).toLocaleString('en')).replace(/,/g,'٬')}
+</script><script>var W=240,M=6,CN='بيج';function f(n){return AR(Math.round(n))}
 function up(){var t=9000+W*65;g('wd').textContent=AR(W);g('wj').textContent=W<200?'(للوحيدين)':W<300?'(تكفي العيلة)':'(تكفي الجيران كمان)';g('tp').textContent=f(t)+' ج';g('mo').textContent=f(t/M)+' ج / شهر';g('im').style.transform='scaleX('+(.9+W/1800)+')'}
 g('w').oninput=function(){W=+this.value;up()};
 g('sw').onclick=function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(x){x.className=''});b.className='on';CN=b.dataset.n;g('im').style.filter='hue-rotate('+b.dataset.h+'deg) saturate(1.2)'};

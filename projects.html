@@ -1,149 +1,64 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>أحمد جهاد | معرض المشاريع</title>
-<meta name="description" content="كل مشاريع أحمد جهاد في مكان واحد: صفحات هبوط، تطبيقات ويب، وألعاب.">
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ahmed Gehad | Portfolio</title>
 <style>
-:root{--bg:#06070f;--c1:#00f5ff;--c2:#7c5cff;--c3:#ff3df2;--c4:#ffd23d;--ink:#eef0ff;--mute:#9aa0c8}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;overflow-x:hidden;line-height:1.6}
-canvas#sky{position:fixed;inset:0;z-index:0;width:100%;height:100%}
-main,header,footer{position:relative;z-index:1}
-.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;perspective:900px}
-.tag{font:700 .8rem/1 monospace;letter-spacing:.3em;color:var(--c1);border:1px solid var(--c1);padding:8px 14px;margin-bottom:26px;box-shadow:0 0 18px #00f5ff55;animation:blink 3s infinite}
-@keyframes blink{50%{opacity:.5}}
-h1{font-size:clamp(3rem,11vw,8.5rem);font-weight:900;line-height:1.05;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3),var(--c1));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 8s linear infinite;filter:drop-shadow(0 0 24px #7c5cff88);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .1s}
-@keyframes flow{to{background-position:300% 0}}
-.sub{font-size:clamp(1.05rem,2.6vw,1.6rem);color:var(--mute);margin-top:18px;max-width:760px}
-.sub b{color:var(--ink)}
-.stats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:38px}
-.stat{min-width:130px;padding:14px 18px;border:2px solid var(--c2);background:#0b0d22cc;backdrop-filter:blur(6px)}
-.stat b{display:block;font-size:2.2rem;color:var(--c1);font-family:monospace}
-.stat span{font-size:.85rem;color:var(--mute)}
-.cta{display:inline-flex;gap:10px;align-items:center;margin-top:36px;padding:16px 34px;font-weight:800;font-size:1.1rem;color:#06070f;background:linear-gradient(90deg,var(--c1),var(--c3));text-decoration:none;box-shadow:0 0 40px #ff3df288;transition:transform .2s}
-.cta:hover{transform:translateY(-4px) scale(1.04)}
-.scroll{position:absolute;bottom:26px;font:700 .75rem monospace;letter-spacing:.3em;color:var(--mute);animation:bob 1.6s infinite}
-@keyframes bob{50%{transform:translateY(8px)}}
-section{padding:90px 5vw;max-width:1280px;margin:auto}
-.sec-t{display:flex;align-items:center;gap:16px;margin-bottom:12px}
-.sec-t i{font:normal 800 .9rem monospace;color:var(--c3);border:1px solid var(--c3);padding:4px 10px}
-.sec-t h2{font-size:clamp(1.8rem,5vw,3.2rem);font-weight:900}
-.sec-d{color:var(--mute);margin-bottom:38px;max-width:640px}
-.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
-.feat{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
-.card{--a:var(--c1);position:relative;display:block;text-decoration:none;color:inherit;padding:26px;background:linear-gradient(160deg,#0e1030ee,#080a1cee);border:2px solid color-mix(in srgb,var(--a) 55%,transparent);transform-style:preserve-3d;transition:transform .15s,box-shadow .3s,border-color .3s;opacity:0;translate:0 40px;overflow:hidden}
-.card.in{opacity:1;translate:0 0;transition:opacity .7s,translate .7s,transform .15s,box-shadow .3s}
-.card:hover{box-shadow:0 0 40px color-mix(in srgb,var(--a) 50%,transparent);border-color:var(--a)}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--a) 28%,transparent),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none}
-.card:hover::before{opacity:1}
-.card .n{font:800 .8rem monospace;color:var(--a);letter-spacing:.2em}
-.card h3{font-size:1.7rem;font-weight:900;margin:8px 0 6px}
-.card p{color:var(--mute);font-size:.98rem;min-height:3.2em}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0}
-.chips span{font:700 .72rem monospace;padding:4px 9px;background:color-mix(in srgb,var(--a) 18%,transparent);color:var(--a);border:1px solid color-mix(in srgb,var(--a) 45%,transparent)}
-.go{display:inline-flex;gap:8px;align-items:center;font-weight:800;color:var(--a)}
-.go::after{content:"\2190";transition:transform .2s}
-.card:hover .go::after{transform:translateX(-8px)}
-.live{position:absolute;top:18px;left:18px;font:800 .7rem monospace;color:#06070f;background:var(--a);padding:3px 9px;display:flex;gap:6px;align-items:center}
-.live::before{content:"";width:7px;height:7px;border-radius:50%;background:#06070f;animation:blink 1s infinite}
-.big{min-height:300px}
-.big h3{font-size:2.3rem}
-.bars{position:absolute;bottom:0;left:0;right:0;height:70px;display:flex;align-items:flex-end;gap:5px;padding:0 20px;opacity:.35;pointer-events:none}
-.bars i{flex:1;background:var(--a);animation:eq 1.6s ease-in-out infinite alternate}
-@keyframes eq{from{height:10%}to{height:100%}}
-.marq{overflow:hidden;border-block:2px solid var(--c2);background:#0b0d22;padding:18px 0;margin:30px 0;direction:ltr}
-.marq div{display:flex;gap:44px;width:max-content;animation:mq 30s linear infinite;font:900 2rem monospace;color:var(--c2)}
-.marq div span:nth-child(3n){color:var(--c1)}.marq div span:nth-child(3n+1){color:var(--c3)}
-@keyframes mq{to{transform:translateX(-50%)}}
-.contact{text-align:center;padding:100px 20px 60px}
-.contact h2{font-size:clamp(2rem,6vw,4rem);font-weight:900;margin-bottom:12px}
-footer{text-align:center;color:var(--mute);padding:30px;font:.8rem monospace}
-@media(max-width:600px){section{padding:60px 18px}.stat{min-width:100px}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1;translate:0 0}}
-</style>
-</head>
-<body>
-<canvas id="sky"></canvas>
-<header class="hero" id="top">
-  <div class="tag">// PORTFOLIO.EXE</div>
-  <h1 id="title">أحمد جهاد</h1>
-  <p class="sub">بصمم وببرمج <b>صفحات هبوط</b> و<b>تطبيقات ويب</b> و<b>ألعاب</b> بالعربي. كل مشاريعي في مكان واحد، وكل كارت تقدر تفتحه.</p>
-  <div class="stats">
-    <div class="stat"><b data-n="43">0</b><span>صفحة هبوط تجريبية</span></div>
-    <div class="stat"><b data-n="9">0</b><span>مشروع على GitHub</span></div>
-    <div class="stat"><b data-n="4">0</b><span>روابط شغالة مباشرة</span></div>
-  </div>
-  <a class="cta" href="https://wa.me/201064177487">ابعتلي على الواتس</a>
-  <div class="scroll">SCROLL ↓</div>
-</header>
-
-<main>
-<section>
-  <div class="sec-t"><i>01</i><h2>الأهم</h2></div>
-  <p class="sec-d">أشغال تقدر تجربها دلوقتي من غير تحميل.</p>
-  <div class="grid feat" id="g-feat"></div>
-</section>
-
-<div class="marq"><div id="mq"></div></div>
-
-<section>
-  <div class="sec-t"><i>02</i><h2>تطبيقات وألعاب</h2></div>
-  <p class="sec-d">مشاريع كود مفتوحة على GitHub. كل كارت بيفتح الريبو بتاعه.</p>
-  <div class="grid" id="g-apps"></div>
-</section>
-
-<section class="contact">
-  <h2>عندك فكرة؟</h2>
-  <p class="sec-d" style="margin:0 auto 24px">قولي على شغلك وهعملك صفحة تبيع.</p>
-  <a class="cta" href="https://wa.me/201064177487">كلمني على الواتس</a>
-  <br><br>
-  <a class="go" style="--a:var(--c1);text-decoration:none" href="https://github.com/savecodee">github.com/savecodee</a>
-</section>
-</main>
-<footer>© AHMED GEHAD · CAIRO · BUILT WITH VANILLA JS</footer>
-
+:root{--bg:#07070b;--ink:#f4efe4;--mute:#a8a396;--g:#d4af37;--g2:#8a6d1f}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Georgia,"Times New Roman","Noto Naskh Arabic",serif;line-height:1.7;overflow-x:hidden}
+[dir=rtl] body{font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+nav,header,main,footer{position:relative;z-index:2}
+nav{position:fixed;top:0;inset-inline:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:linear-gradient(#07070bf0,#07070b00)}
+.logo{font-weight:700;letter-spacing:.3em;font-size:.8rem;color:var(--g)}
+.lang{cursor:pointer;border:1px solid var(--g);color:var(--g);background:none;padding:7px 18px;font:700 .8rem monospace;letter-spacing:.15em}.lang:hover{background:var(--g);color:#000}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:100px 6vw 60px}
+.tag{font:700 .75rem monospace;letter-spacing:.4em;color:var(--g);border-block:1px solid var(--g);padding:8px 22px;margin-bottom:30px}
+h1{font-size:clamp(3.2rem,11vw,9rem);line-height:1;font-weight:700;background:linear-gradient(100deg,#fff 10%,var(--g) 50%,#fff 90%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 7s linear infinite;letter-spacing:-.01em}
+@keyframes sh{to{background-position:-250% 0}}
+.lead{font-size:clamp(1.05rem,2.2vw,1.5rem);color:var(--mute);max-width:700px;margin:26px 0 34px}
+.stats{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin-bottom:38px}
+.stats div b{display:block;font-size:2.8rem;color:var(--g);font-weight:700;line-height:1}.stats div span{font-size:.85rem;color:var(--mute)}
+.btn{display:inline-block;padding:16px 38px;font-weight:800;text-decoration:none;color:#07070b;background:linear-gradient(100deg,var(--g),#f3dd8a,var(--g2));background-size:200%;transition:.3s;letter-spacing:.05em}
+.btn:hover{background-position:100% 0;transform:translateY(-3px);box-shadow:0 14px 50px #d4af3766}
+section{padding:90px 6vw;max-width:1300px;margin:auto}
+.kick{font:700 .75rem monospace;letter-spacing:.35em;color:var(--g);margin-bottom:12px}
+h2{font-size:clamp(2rem,5vw,3.6rem);font-weight:700;margin-bottom:14px}
+.sd{color:var(--mute);max-width:640px;margin-bottom:44px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.card{--a:var(--g);position:relative;padding:30px;background:linear-gradient(160deg,#12121bf0,#0a0a10f0);border:1px solid #2a2a36;transition:.35s;overflow:hidden;display:flex;flex-direction:column;opacity:0;translate:0 40px}
+.card.in{opacity:1;translate:0 0;transition:opacity .8s,translate .8s,border-color .3s,box-shadow .3s}
+.card::after{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--a),transparent);opacity:.8}
+.card:hover{border-color:var(--a);box-shadow:0 0 50px color-mix(in srgb,var(--a) 25%,transparent)}
+.card .n{font:700 .8rem monospace;color:var(--a);letter-spacing:.2em}
+.tg{position:absolute;top:22px;inset-inline-end:22px;font:800 .65rem monospace;letter-spacing:.15em;color:#07070b;background:var(--a);padding:3px 10px}
+.card h3{font-size:1.7rem;margin:10px 0 8px;font-weight:700}.card p{color:var(--mute);font-size:.98rem;flex:1}
+.tags{font:700 .72rem monospace;color:var(--a);margin:18px 0;letter-spacing:.08em;opacity:.9}
+.act{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.go{font-weight:800;color:#07070b;background:var(--a);padding:10px 22px;text-decoration:none;transition:.25s}.go:hover{filter:brightness(1.15);transform:translateY(-2px)}
+.sub{color:var(--mute);font-size:.9rem}.sub:hover{color:var(--a)}
+.why{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.w{padding:30px;border-inline-start:2px solid var(--g);background:#0d0d14}.w b{font-size:1.3rem;display:block;margin-bottom:6px}.w p{color:var(--mute)}
+.end{text-align:center;padding:120px 6vw}.end p{color:var(--mute);margin:10px 0 30px}
+footer{text-align:center;padding:26px;font:.75rem monospace;color:#66645b;border-top:1px solid #1d1d27}
+.rv2{opacity:0;translate:0 30px;transition:.8s}.rv2.in{opacity:1;translate:0 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card,.rv2{opacity:1;translate:0 0}}
+</style></head><body><canvas id="c"></canvas>
+<nav><div class="logo">AHMED GEHAD</div><button class="lang">عربي</button></nav>
+<header class="hero"><div class="tag" data-k="tag"></div><h1 data-k="h1"></h1><p class="lead" data-k="lead"></p>
+<div class="stats"><div><b data-n="44">0</b><span data-k="s1"></span></div><div><b data-n="12">0</b><span data-k="s2"></span></div><div><b data-n="2">0</b><span data-k="s3"></span></div></div>
+<a class="btn" href="https://wa.me/201064177487" target="_blank" rel="noopener" data-k="cta"></a></header>
+<main><section><div class="kick" data-k="k1"></div><h2 data-k="h2"></h2><p class="sd" data-k="d2"></p><div class="grid"><article class="card rv" style="--a:#d4af37"><span class="tg" data-k="livetag"></span><div class="n">01</div><h3 data-k="p0n"></h3><p data-k="p0d"></p><div class="tags">HTML · CSS · Canvas</div><div class="act"><a class="go" href="https://savecodee.github.io/Landingpage/examples.html" target="_blank" rel="noopener" data-k="open"></a></div></article><article class="card rv" style="--a:#00d4ff"><span class="tg" data-k="livetag"></span><div class="n">02</div><h3 data-k="p1n"></h3><p data-k="p1d"></p><div class="tags">Landing · WhatsApp</div><div class="act"><a class="go" href="https://nike-slides-eg-3269.surge.sh" target="_blank" rel="noopener" data-k="open"></a></div></article><article class="card rv" style="--a:#3dff9a"><span class="tg" data-k="livetag"></span><div class="n">03</div><h3 data-k="p2n"></h3><p data-k="p2d"></p><div class="tags">PWA · Offline · AR/EN</div><div class="act"><a class="go" href="https://rwtn-0b6ead126ef1.surge.sh" target="_blank" rel="noopener" data-k="open"></a><a class="sub" href="https://github.com/savecodee/routine" target="_blank" rel="noopener" data-k="code"></a></div></article><article class="card rv" style="--a:#ff6b3d"><span class="tg" data-k="livetag"></span><div class="n">04</div><h3 data-k="p3n"></h3><p data-k="p3d"></p><div class="tags">JavaScript · Canvas</div><div class="act"><a class="go" href="https://savecodee.github.io/false-path/" target="_blank" rel="noopener" data-k="open"></a><a class="sub" href="https://github.com/savecodee/false-path" target="_blank" rel="noopener" data-k="code"></a></div></article><article class="card rv" style="--a:#8fd19e"><span class="tg" data-k="showtag"></span><div class="n">05</div><h3 data-k="p4n"></h3><p data-k="p4d"></p><div class="tags">TypeScript · PWA</div><div class="act"><a class="go" href="https://savecodee.github.io/Landingpage/sukoon-showcase.html" target="_blank" rel="noopener" data-k="show"></a><a class="sub" href="https://github.com/savecodee/sukoon" target="_blank" rel="noopener" data-k="code"></a></div></article><article class="card rv" style="--a:#f0a8c8"><span class="tg" data-k="showtag"></span><div class="n">06</div><h3 data-k="p5n"></h3><p data-k="p5d"></p><div class="tags">TypeScript · Realtime</div><div class="act"><a class="go" href="https://savecodee.github.io/Landingpage/qalam-showcase.html" target="_blank" rel="noopener" data-k="show"></a><a class="sub" href="https://github.com/savecodee/qalam" target="_blank" rel="noopener" data-k="code"></a></div></article><article class="card rv" style="--a:#e8c36a"><span class="tg" data-k="showtag"></span><div class="n">07</div><h3 data-k="p6n"></h3><p data-k="p6d"></p><div class="tags">TypeScript · Local-first</div><div class="act"><a class="go" href="https://savecodee.github.io/Landingpage/manara-showcase.html" target="_blank" rel="noopener" data-k="show"></a><a class="sub" href="https://github.com/savecodee/manara" target="_blank" rel="noopener" data-k="code"></a></div></article><article class="card rv" style="--a:#d9a066"><span class="tg" data-k="showtag"></span><div class="n">08</div><h3 data-k="p7n"></h3><p data-k="p7d"></p><div class="tags">TypeScript · Realtime</div><div class="act"><a class="go" href="https://savecodee.github.io/Landingpage/guest-ledger-showcase.html" target="_blank" rel="noopener" data-k="show"></a><a class="sub" href="https://github.com/savecodee/guest-ledger" target="_blank" rel="noopener" data-k="code"></a></div></article><article class="card rv" style="--a:#6fd6ff"><span class="tg" data-k="showtag"></span><div class="n">09</div><h3 data-k="p8n"></h3><p data-k="p8d"></p><div class="tags">TypeScript · Postgres</div><div class="act"><a class="go" href="https://savecodee.github.io/Landingpage/digital-bottle-showcase.html" target="_blank" rel="noopener" data-k="show"></a><a class="sub" href="https://github.com/savecodee/digital-bottle" target="_blank" rel="noopener" data-k="code"></a></div></article><article class="card rv" style="--a:#b8c0d0"><span class="tg" data-k="codetag"></span><div class="n">10</div><h3 data-k="p9n"></h3><p data-k="p9d"></p><div class="tags">TypeScript</div><div class="act"><a class="go" href="https://github.com/savecodee/summitaa-roofing" target="_blank" rel="noopener" data-k="code"></a></div></article><article class="card rv" style="--a:#e0b84a"><span class="tg" data-k="livetag"></span><div class="n">11</div><h3 data-k="p10n"></h3><p data-k="p10d"></p><div class="tags">HTML · CSS · JS</div><div class="act"><a class="go" href="https://savecodee.github.io/Landingpage/" target="_blank" rel="noopener" data-k="open"></a><a class="sub" href="https://github.com/savecodee/Landingpage" target="_blank" rel="noopener" data-k="code"></a></div></article></div></section>
+<section><div class="kick" data-k="why"></div><div class="why"><div class="w rv2"><b data-k="w1t"></b><p data-k="w1d"></p></div><div class="w rv2"><b data-k="w2t"></b><p data-k="w2d"></p></div><div class="w rv2"><b data-k="w3t"></b><p data-k="w3d"></p></div></div></section>
+<section class="end"><h2 data-k="c1"></h2><p data-k="c2"></p><a class="btn" href="https://wa.me/201064177487" target="_blank" rel="noopener" data-k="cta"></a></section></main>
+<footer>© AHMED GEHAD · CAIRO · github.com/savecodee</footer>
 <script>
-const FEAT=[
- {n:"01",t:"معرض صفحات الهبوط",d:"43 صفحة تجريبية لأنشطة مختلفة: مطاعم، عيادات، خدمات، موضة، وأكتر. أنيميشن وصور وحاسبات تفاعلية.",c:["HTML","CSS","Canvas","RTL"],u:"https://savecodee.github.io/Landingpage/examples.html",a:"#ff3df2",live:1,big:1},
- {n:"02",t:"متجر السلايدز",d:"صفحة بيع لسليبر بـ6 ألوان وزر طلب على واتساب.",c:["Landing","WhatsApp","Surge"],u:"https://nike-slides-eg-3269.surge.sh",a:"#00f5ff",live:1,big:1},
- {n:"03",t:"روتيني",d:"متتبع روتين يومي كتطبيق PWA بيشتغل أوفلاين وبياناتك على جهازك بس. عربي وإنجليزي.",c:["PWA","Offline","AR/EN"],u:"https://rwtn-0b6ead126ef1.surge.sh",a:"#3dff7a",live:1,big:1}
-];
-const APPS=[
- {n:"04",t:"سكون",d:"مؤقت بومودورو هادي بشجرة بتكبر مع التركيز. بيشتغل كتطبيق.",c:["TypeScript","PWA","Pomodoro"],u:"https://github.com/savecodee/sukoon",a:"#ffd23d"},
- {n:"05",t:"قلم",d:"شخصين بيكتبوا نفس الصفحة في نفس الوقت.",c:["TypeScript","Realtime"],u:"https://github.com/savecodee/qalam",a:"#ff3df2"},
- {n:"06",t:"منارة",d:"دفتر أهداف للمشاريع. البيانات بتفضل على جهازك.",c:["TypeScript","Local-first"],u:"https://github.com/savecodee/manara",a:"#3dff7a"},
- {n:"07",t:"دفتر الضيافة",d:"دفتر ضيوف للبيت. السطر بيظهر فور ما يتكتب.",c:["TypeScript","Live"],u:"https://github.com/savecodee/guest-ledger",a:"#00f5ff"},
- {n:"08",t:"زجاجة رقمية",d:"بحر حروف عام. ترمي زجاجة وغريب يكتب اللي بعدها.",c:["TypeScript","Social"],u:"https://github.com/savecodee/digital-bottle",a:"#7c5cff"},
- {n:"09",t:"FALSE PATH",d:"لعبة منصات بيكسل ثنائية الأبعاد عن الخداع المنطقي.",c:["JavaScript","Pixel Art","Game"],u:"https://savecodee.github.io/false-path/",a:"#ff6b3d",live:1},
- {n:"10",t:"سمّيتاء للأسقف",d:"صفحة هبوط لشركة أسقف مكتوبة بـ TypeScript.",c:["TypeScript","Landing"],u:"https://github.com/savecodee/summitaa-roofing",a:"#ffd23d"},
- {n:"11",t:"صفحة الهبوط الأصلية",d:"صفحة منتج عربية RTL بنموذج طلب سريع، من غير أي فريمورك.",c:["HTML","CSS","JS"],u:"https://savecodee.github.io/Landingpage/",a:"#00f5ff",live:1}
-];
-function mk(p){const a=document.createElement('a');a.className='card'+(p.big?' big':'');a.href=p.u;a.target='_blank';a.rel='noopener';a.style.setProperty('--a',p.a);
- let bars='';if(p.big){bars='<div class="bars">'+Array.from({length:30},(_,i)=>`<i style="animation-delay:${(i*.11).toFixed(2)}s;animation-duration:${(1.2+(i%5)*.3).toFixed(1)}s"></i>`).join('')+'</div>'}
- a.innerHTML=`${p.live?'<span class="live">LIVE</span>':''}<div class="n">${p.n}</div><h3>${p.t}</h3><p>${p.d}</p><div class="chips">${p.c.map(x=>`<span>${x}</span>`).join('')}</div><span class="go">${p.live?'افتح الشغل':'افتح الكود'}</span>${bars}`;
- a.addEventListener('pointermove',e=>{const r=a.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;a.style.setProperty('--mx',x*100+'%');a.style.setProperty('--my',y*100+'%');a.style.transform=`perspective(800px) rotateY(${(x-.5)*-10}deg) rotateX(${(y-.5)*8}deg) translateZ(6px)`});
- a.addEventListener('pointerleave',()=>a.style.transform='');return a}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),e.target.dataset.d||0);io.unobserve(e.target)}}),{threshold:.12});
-function fill(id,list){const g=document.getElementById(id);list.forEach((p,i)=>{const c=mk(p);c.dataset.d=(i%3)*120;g.appendChild(c);io.observe(c)})}
-fill('g-feat',FEAT);fill('g-apps',APPS);
-const words=["LANDING PAGES","PWA","PIXEL GAMES","ARABIC UX","CANVAS","REALTIME","VIBE CODING"];
-document.getElementById('mq').innerHTML=[...words,...words].map(w=>`<span>${w}</span><span>//</span>`).join('');
-// counters
-document.querySelectorAll('[data-n]').forEach(el=>{const to=+el.dataset.n;let s=null;const f=t=>{s=s||t;const p=Math.min((t-s)/1400,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
-// title tilt
-const h=document.getElementById('title');addEventListener('pointermove',e=>{h.style.setProperty('--ry',((e.clientX/innerWidth)-.5)*14+'deg');h.style.setProperty('--rx',((e.clientY/innerHeight)-.5)*-10+'deg')});
-// starfield + constellation
-const cv=document.getElementById('sky'),cx=cv.getContext('2d');let W,H,P=[],mx=-999,my=-999;
-function rs(){W=cv.width=innerWidth*devicePixelRatio;H=cv.height=innerHeight*devicePixelRatio;P=Array.from({length:Math.min(110,innerWidth/10)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3*devicePixelRatio,vy:(Math.random()-.5)*.3*devicePixelRatio,r:(Math.random()*1.6+.6)*devicePixelRatio,c:['#00f5ff','#ff3df2','#7c5cff','#ffffff'][Math.random()*4|0]}))}
-addEventListener('resize',rs);rs();addEventListener('pointermove',e=>{mx=e.clientX*devicePixelRatio;my=e.clientY*devicePixelRatio});
-(function loop(){cx.clearRect(0,0,W,H);const D=140*devicePixelRatio;
- for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;cx.fillStyle=p.c;cx.globalAlpha=.85;cx.fillRect(p.x,p.y,p.r*2,p.r*2)}
- for(let i=0;i<P.length;i++){for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<D){cx.globalAlpha=(1-d/D)*.35;cx.strokeStyle='#7c5cff';cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}
-  const d=Math.hypot(P[i].x-mx,P[i].y-my);if(d<D*1.6){cx.globalAlpha=(1-d/(D*1.6))*.7;cx.strokeStyle='#00f5ff';cx.beginPath();cx.moveTo(P[i].x,P[i].y);cx.lineTo(mx,my);cx.stroke()}}
- requestAnimationFrame(loop)})();
-</script>
-</body>
-</html>
+const T={"title": {"en": "Ahmed Gehad | Portfolio", "ar": "أحمد جهاد | معرض الأعمال"}, "tag": {"en": "PORTFOLIO", "ar": "معرض الأعمال"}, "h1": {"en": "Ahmed Gehad", "ar": "أحمد جهاد"}, "lead": {"en": "I design and build landing pages, web apps and games that feel premium and sell. Arabic-first, English-ready.", "ar": "بصمم وببرمج صفحات هبوط وتطبيقات وألعاب بإحساس فخم وبتبيع. عربي أولًا وجاهزة بالإنجليزي."}, "s1": {"en": "landing page demos", "ar": "صفحة هبوط تجريبية"}, "s2": {"en": "projects", "ar": "مشروع"}, "s3": {"en": "languages", "ar": "لغات"}, "cta": {"en": "Start your project", "ar": "ابدأ مشروعك"}, "k1": {"en": "SELECTED WORK", "ar": "أعمال مختارة"}, "h2": {"en": "Everything I have built", "ar": "كل اللي بنيته"}, "d2": {"en": "Live work opens in your browser. App showcases explain each project with a presentation page you can share.", "ar": "الشغل المباشر بيفتح في المتصفح. وصفحات العرض بتشرح كل مشروع بصفحة تقدر تشاركها."}, "why": {"en": "Why work with me", "ar": "ليه تشتغل معايا"}, "w1t": {"en": "Built to convert", "ar": "معمول عشان يبيع"}, "w1d": {"en": "Every page has a clear offer, a reason to trust, and one easy action.", "ar": "كل صفحة فيها عرض واضح وسبب للثقة وخطوة سهلة واحدة."}, "w2t": {"en": "Arabic and English", "ar": "عربي وإنجليزي"}, "w2d": {"en": "Proper right-to-left design, not a flipped template.", "ar": "تصميم يمين لشمال صح، مش قالب اتقلب."}, "w3t": {"en": "Fast and light", "ar": "سريع وخفيف"}, "w3d": {"en": "No heavy frameworks. Pages load quickly on a phone.", "ar": "من غير فريمورك تقيل. الصفحات بتفتح بسرعة على الموبايل."}, "c1": {"en": "Ready when you are", "ar": "جاهز وقت ما تكون جاهز"}, "c2": {"en": "Tell me about your business on WhatsApp.", "ar": "احكيلي عن شغلك على الواتس."}, "open": {"en": "Open live", "ar": "افتح الشغل"}, "show": {"en": "View showcase", "ar": "شوف العرض"}, "code": {"en": "Source code", "ar": "الكود"}, "livetag": {"en": "LIVE", "ar": "مباشر"}, "showtag": {"en": "SHOWCASE", "ar": "عرض"}, "codetag": {"en": "CODE", "ar": "كود"}, "p0n": {"en": "Landing Page Gallery", "ar": "معرض صفحات الهبوط"}, "p0d": {"en": "44 Arabic-first landing pages for real businesses. Animated, persuasive, ready to adapt.", "ar": "44 صفحة هبوط عربية لأنشطة حقيقية. أنيميشن وإقناع وجاهزة للتعديل."}, "p1n": {"en": "Slides Shop", "ar": "متجر السلايدز"}, "p1d": {"en": "A sales page for a slipper store: six colors and a WhatsApp order button.", "ar": "صفحة بيع لمتجر سليبر: ستة ألوان وزر طلب على واتساب."}, "p2n": {"en": "Routine", "ar": "روتيني"}, "p2d": {"en": "Daily routine tracker as an installable app. Works offline, data stays on your device.", "ar": "متتبع روتين يومي كتطبيق بيتثبت. بيشتغل أوفلاين وبياناتك على جهازك."}, "p3n": {"en": "False Path", "ar": "False Path"}, "p3d": {"en": "A pixel-art puzzle platformer about rooms that lie. Playable in the browser.", "ar": "لعبة منصات بيكسل عن غرف بتكدب. تتلعب من المتصفح."}, "p4n": {"en": "Sukoon", "ar": "سكون"}, "p4d": {"en": "A calm Pomodoro timer where focus grows a tree.", "ar": "مؤقت بومودورو هادي والتركيز فيه بيكبّر شجرة."}, "p5n": {"en": "Qalam", "ar": "قلم"}, "p5d": {"en": "Two people writing the same page at the same moment.", "ar": "شخصين بيكتبوا نفس الصفحة في نفس اللحظة."}, "p6n": {"en": "Manara", "ar": "منارة"}, "p6d": {"en": "A goal notebook: one project, one step, now.", "ar": "دفتر أهداف: مشروع واحد، خطوة واحدة، دلوقتي."}, "p7n": {"en": "Guest Ledger", "ar": "دفتر الضيافة"}, "p7d": {"en": "A guestbook for your home with page-turn and stamp.", "ar": "دفتر ضيافة لبيتك بقلب صفحة وختم."}, "p8n": {"en": "Digital Bottle", "ar": "زجاجة رقمية"}, "p8d": {"en": "A public sea of letters. Throw a bottle, a stranger writes the next one.", "ar": "بحر رسايل عام. ارمي زجاجة وغريب يكتب اللي بعدها."}, "p9n": {"en": "Summitaa Roofing", "ar": "سميتاء للأسقف"}, "p9d": {"en": "A landing page for a roofing company.", "ar": "صفحة هبوط لشركة أسقف."}, "p10n": {"en": "Original Landing Page", "ar": "صفحة الهبوط الأصلية"}, "p10d": {"en": "The first Arabic RTL product page with a quick-checkout form, no frameworks.", "ar": "أول صفحة منتج عربية RTL بنموذج طلب سريع من غير فريمورك."}};let L=localStorage.getItem('lang')||((navigator.language||'').startsWith('ar')?'ar':'en');
+function setL(l){L=l;localStorage.setItem('lang',l);document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';document.querySelectorAll('[data-k]').forEach(e=>{const v=T[e.dataset.k];if(v)e.textContent=v[l]});document.querySelector('.lang').textContent=l==='ar'?'EN':'عربي';document.title=T.title[l]}
+document.querySelector('.lang').onclick=()=>setL(L==='ar'?'en':'ar');setL(L);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),(e.target.dataset.d||0));io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.card,.rv2').forEach((e,i)=>{e.dataset.d=(i%3)*110;io.observe(e)});
+document.querySelectorAll('[data-n]').forEach(el=>{const to=+el.dataset.n;let s=null;const f=t=>{s=s||t;const p=Math.min((t-s)/1500,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+const cv=document.getElementById('c'),x=cv.getContext('2d');let W,H,P=[],mx=-999,my=-999,d=devicePixelRatio||1;
+function rs(){W=cv.width=innerWidth*d;H=cv.height=innerHeight*d;P=Array.from({length:Math.min(70,innerWidth/14)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25*d,vy:(Math.random()-.5)*.25*d,r:(Math.random()+.5)*1.6*d}))}
+addEventListener('resize',rs);rs();addEventListener('pointermove',e=>{mx=e.clientX*d;my=e.clientY*d});
+(function lp(){x.clearRect(0,0,W,H);const D=150*d;for(const p of P){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;x.fillStyle='#d4af37';x.globalAlpha=.7;x.fillRect(p.x,p.y,p.r*2,p.r*2)}
+for(let i=0;i<P.length;i++){for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],q=Math.hypot(a.x-b.x,a.y-b.y);if(q<D){x.globalAlpha=(1-q/D)*.22;x.strokeStyle='#d4af37';x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.stroke()}}const q=Math.hypot(P[i].x-mx,P[i].y-my);if(q<D*1.5){x.globalAlpha=(1-q/(D*1.5))*.6;x.strokeStyle='#f3dd8a';x.beginPath();x.moveTo(P[i].x,P[i].y);x.lineTo(mx,my);x.stroke()}}requestAnimationFrame(lp)})();
+</script></body></html>

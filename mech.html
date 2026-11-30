@@ -1,0 +1,78 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جراج التُرس | ميكانيكي بيفهم عربيتك</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--r:#ff3b1f;--n:#121212}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--n);color:#eee;font-family:'Tajawal',sans-serif;line-height:1.7;overflow-x:hidden}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.s{transform:scale(.88)}.rv.l{transform:translateX(-40px)}.rv.r{transform:translateX(40px)}
+.rv.in{opacity:1;transform:none}
+.wipe{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}.wipe.in{clip-path:inset(0)}
+[data-tilt]{transform-style:preserve-3d;transition:transform .15s;will-change:transform}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv,.wipe{opacity:1;transform:none;clip-path:none;transition:none}}
+
+.hero{padding:30px 20px 10px;text-align:center;position:relative;overflow:hidden}
+.hero h1{font:900 46px/1.1 'Tajawal'}.hero h1 span{color:var(--r)}.hero p{opacity:.7;margin-top:8px}
+.gauge{width:260px;height:150px;margin:20px auto 0;position:relative}.gauge svg{width:100%}.needle{transform-origin:130px 130px;transition:transform 1.6s cubic-bezier(.2,1.4,.4,1)}
+.gauge b{position:absolute;bottom:0;inset-inline:0;font:900 30px 'Tajawal'}
+.bt{display:block;text-align:center;background:var(--r);color:#fff;font-weight:900;font-size:19px;padding:16px;border-radius:12px;text-decoration:none;margin-top:18px}
+.gears{position:absolute;top:-30px;left:-40px;opacity:.12;animation:sp 20s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.sec{padding:50px 20px 0}.sec h2{font:900 30px/1.2 'Tajawal'}.sec h2 span{color:var(--r)}
+.dg{margin-top:16px;display:grid;gap:8px}.dg button{display:flex;justify-content:space-between;align-items:center;background:#1c1c1c;border:1px solid #333;border-radius:14px;padding:14px;color:#eee;font:800 15px 'Tajawal';text-align:right}.dg button.on{border-color:var(--r);background:#2a1410}
+.dgr{margin-top:10px;background:#1c1c1c;border-radius:16px;padding:16px;min-height:90px;border-inline-start:4px solid var(--r)}
+.pin{height:320vh;position:relative;margin-top:40px}.stg{position:sticky;top:0;height:100vh;padding:60px 20px 0;display:flex;flex-direction:column;justify-content:center;background:#0a0a0a}
+.stg h2{font:900 30px/1.2 'Tajawal';margin-bottom:14px}.stg h2 span{color:var(--r)}
+.bar{height:16px;border-radius:99px;background:#222;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,#ff3b1f,#ffb21f);width:calc(var(--w)*var(--p,0)*100%)}
+.bl{display:flex;justify-content:space-between;font-weight:800;font-size:14px;margin-top:10px}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}.st div{background:#1c1c1c;border-radius:16px;padding:14px 4px;text-align:center}.st b{display:block;font:900 26px 'Tajawal';color:var(--r)}.st span{font-size:11px;opacity:.6}
+.f{margin-top:20px;background:#1c1c1c;border-radius:22px;padding:20px}.f input{width:100%;padding:13px;margin-top:8px;border-radius:10px;border:0;font:500 16px 'Tajawal'}.go{width:100%;margin-top:10px;padding:16px;border:0;border-radius:10px;background:var(--r);color:#fff;font:900 18px 'Tajawal'}
+.rev{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:22px -20px 0;padding:0 20px}.rev div{flex:0 0 80%;scroll-snap-align:center;background:#1c1c1c;border-radius:18px;padding:16px;font-size:14px}.rev i{color:#ffb21f;font-style:normal}.rev small{opacity:.55;display:block}
+.dm{text-align:center;font-size:11px;opacity:.4;padding:30px 0 90px}
+.sk{position:fixed;bottom:12px;inset-inline:14px;z-index:40;background:var(--r);color:#fff;border-radius:12px;padding:12px 20px;display:flex;justify-content:space-between;font-weight:900;text-decoration:none;transform:translateY(150%);transition:.4s}.sk.on{transform:none}
+</style></head><body>
+<section class="hero"><svg class="gears" width="220" height="220" viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" fill="none" stroke="#fff" stroke-width="12" stroke-dasharray="8 6"/><circle cx="50" cy="50" r="12" fill="#fff"/></svg><h1>عربيتك <span>بتتكلم</span><br>إحنا بنفهمها</h1><p>فحص كمبيوتر، صيانة دورية، وقطع أصلية. شغل قدامك.</p>
+<div class="gauge"><svg viewBox="0 0 260 150"><path d="M20 130A110 110 0 0 1 240 130" fill="none" stroke="#2a2a2a" stroke-width="16"/><path d="M20 130A110 110 0 0 1 240 130" fill="none" stroke="#ff3b1f" stroke-width="16" stroke-dasharray="345" stroke-dashoffset="90"/><g class="needle" id="nd" style="transform:rotate(-90deg)"><line x1="130" y1="130" x2="130" y2="34" stroke="#fff" stroke-width="4"/></g><circle cx="130" cy="130" r="9" fill="#fff"/></svg><b id="gv">٠٪</b></div><a class="bt" href="#o">احجز فحص كمبيوتر</a></section>
+<section class="sec"><h2 class="rv">عربيتك <span>فيها إيه؟</span></h2><div class="dg rv" id="dg"><button data-t="صوت فرامل: غالبا الفحمات خلصت. الفحص بيحدد وبنغيّرها في نفس اليوم.">صوت في الفرامل <span>›</span></button><button data-t="سخونة: ممكن الرادياتير أو المياه. ما تكمّلش سواقة وكلمنا.">العربية بتسخن <span>›</span></button><button data-t="لمبة المحرك: الفحص بالكمبيوتر بيقرأ العطل بالظبط.">لمبة المحرك منورة <span>›</span></button></div><div class="dgr rv" id="dr">اختار العرض.</div></section>
+<div class="pin" id="pin"><div class="stg"><h2>فحص <span>٦٠ نقطة</span></h2><div class="bl"><span>المحرك</span><span id="a1">٠٪</span></div><div class="bar" style="--w:.96"><i></i></div><div class="bl"><span>الفرامل</span><span>٠٪</span></div><div class="bar" style="--w:.72"><i></i></div><div class="bl"><span>التعليق</span><span>٠٪</span></div><div class="bar" style="--w:.85"><i></i></div><div class="bl"><span>الكهربا</span><span>٠٪</span></div><div class="bar" style="--w:.6"><i></i></div></div></div>
+<section class="sec" style="padding-top:20px"><div class="st"><div class="rv"><b data-count="7000" data-suf="+">٠</b><span>عربية</span></div><div class="rv"><b data-count="60" data-suf=" نقطة">٠</b><span>فحص</span></div><div class="rv"><b data-count="6" data-suf=" شهور">٠</b><span>ضمان</span></div></div>
+<div class="f rv" id="o"><input id="n" placeholder="الاسم"><input id="p" placeholder="الموبايل 01xxxxxxxxx"><input id="c" placeholder="نوع وموديل العربية"><button class="go" id="go">احجز على واتساب</button></div>
+<div class="rev"><div><i>★★★★★</i><p>قالي العطل بالظبط وبسعر عادل.</p><small>ك. طارق (نموذج)</small></div><div><i>★★★★★</i><p>الشغل قدامي وبالقطع الأصلية.</p><small>م. منى (نموذج)</small></div></div></section>
+<div class="dm">نموذج تصميم لصفحة هبوط · الأسعار والتقييمات تجريبية</div>
+<a class="sk" id="sk" href="#o"><span>جراج التُرس · فحص كمبيوتر</span><span>احجز ←</span></a>
+<script>(function(){
+var D='٠١٢٣٤٥٦٧٨٩';window.AR=function(n){return String(n).replace(/\d/g,function(d){return D[d]})};
+window.WA=function(t){window.open('https://wa.me/201064177487?text='+encodeURIComponent(t),'_blank')};
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;e.classList.add('in');io.unobserve(e);
+if(e.hasAttribute('data-count')){var to=+e.getAttribute('data-count'),su=e.getAttribute('data-suf')||'',t0=performance.now(),du=1600;(function f(t){var p=Math.min(1,(t-t0)/du);p=1-Math.pow(1-p,3);e.textContent=AR(Math.round(to*p).toLocaleString('en'))+su;if(p<1)requestAnimationFrame(f)})(t0)}})},{threshold:.15});
+document.querySelectorAll('.rv,.wipe,[data-count]').forEach(function(e){io.observe(e)});
+var T=[].slice.call(document.querySelectorAll('[data-tilt]'));
+T.forEach(function(e){var m=+e.getAttribute('data-tilt')||12;function mv(ev){var r=e.getBoundingClientRect(),p=ev.touches?ev.touches[0]:ev,x=(p.clientX-r.left)/r.width-.5,y=(p.clientY-r.top)/r.height-.5;e.style.transform='perspective(800px) rotateY('+(x*m)+'deg) rotateX('+(-y*m)+'deg)'}function lv(){e.style.transform=''}
+e.addEventListener('pointermove',mv);e.addEventListener('pointerleave',lv);e.addEventListener('touchmove',mv,{passive:true});e.addEventListener('touchend',lv)});
+var P=[].slice.call(document.querySelectorAll('[data-px]')),tick=false;
+function sc(){var h=innerHeight,s=scrollY,m=document.documentElement.scrollHeight-h;document.documentElement.style.setProperty('--sp',(m>0?s/m:0).toFixed(4));
+P.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-200||r.top>h+200)return;var k=+e.getAttribute('data-px'),c=(r.top+r.height/2-h/2);e.style.setProperty('--py',(c*k*-1).toFixed(1)+'px');e.style.setProperty('--pr',(c*k*-.04).toFixed(2)+'deg')});tick=false}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(sc)}},{passive:true});addEventListener('resize',sc);sc();
+})();
+(function(){
+var S=[].slice.call(document.querySelectorAll('[data-scrub]')),Pn=[].slice.call(document.querySelectorAll('.pin')),t=false;
+function cl(x){return Math.max(0,Math.min(1,x))}
+function u(){var h=innerHeight;S.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-100||r.top>h+100)return;e.style.setProperty('--k',cl((h-r.top)/(h+r.height)).toFixed(4))});
+Pn.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-100||r.top>h+100)return;e.style.setProperty('--p',cl(-r.top/(r.height-h)).toFixed(4))});t=false}
+addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});addEventListener('resize',u);u();
+window.SPARK=function(cv,col,n){var c=cv.getContext('2d'),P=[],w,h,dpr=Math.min(2,devicePixelRatio||1);function rs(){w=cv.width=cv.clientWidth*dpr;h=cv.height=cv.clientHeight*dpr}rs();addEventListener('resize',rs);
+function add(x,y,b){P.push({x:x,y:y,vx:(Math.random()-.5)*(b?3:.4)*dpr,vy:(Math.random()-.5)*(b?3:.4)*dpr-.2*dpr,l:1,s:(Math.random()*2+1)*dpr})}
+for(var i=0;i<n;i++)add(Math.random()*w,Math.random()*h);
+function mv(e){var r=cv.getBoundingClientRect(),p=e.touches?e.touches[0]:e,x=(p.clientX-r.left)*dpr,y=(p.clientY-r.top)*dpr;for(var i=0;i<3;i++)add(x,y,1)}
+cv.parentNode.addEventListener('pointermove',mv);cv.parentNode.addEventListener('touchmove',mv,{passive:true});
+var vis=true;new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+(function f(){if(vis){c.clearRect(0,0,w,h);for(var i=P.length-1;i>=0;i--){var p=P[i];p.x+=p.vx;p.y+=p.vy;p.l-=.006;if(p.l<=0){if(P.length>n)P.splice(i,1);else{p.x=Math.random()*w;p.y=Math.random()*h;p.l=1}continue}
+c.globalAlpha=Math.abs(Math.sin(p.l*Math.PI))*.9;c.fillStyle=col;c.beginPath();c.arc(p.x,p.y,p.s,0,7);c.fill()}}requestAnimationFrame(f)})()}
+})();
+
+function g(i){return document.getElementById(i)}
+setTimeout(function(){g('nd').style.transform='rotate(55deg)';var v=0,t=setInterval(function(){v+=2;g('gv').textContent=AR(Math.min(v,98))+'٪';if(v>=98)clearInterval(t)},30)},500);
+g('dg').onclick=function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(y){y.className=''});b.className='on';g('dr').textContent=b.dataset.t};
+var pin=g('pin'),sp=pin.querySelectorAll('.bl span:last-child'),W=[.96,.72,.85,.6];addEventListener('scroll',function(){var p=+getComputedStyle(pin).getPropertyValue('--p')||0;for(var i=0;i<4;i++)sp[i].textContent=AR(Math.round(W[i]*p*100))+'٪'},{passive:true});
+g('go').onclick=function(){var n=g('n').value,p=g('p').value;if(!n||!/^01\d{9}$/.test(p)){alert('اكتب الاسم ورقم موبايل صحيح');return}WA('حجز فحص كمبيوتر\nالعربية: '+g('c').value+'\nالاسم: '+n+'\nالموبايل: '+p)};
+var sk=g('sk');addEventListener('scroll',function(){sk.classList.toggle('on',scrollY>innerHeight*.9&&g('o').getBoundingClientRect().top>innerHeight*.7)},{passive:true});
+</script></body></html>

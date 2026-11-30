@@ -1,0 +1,85 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>نمو | كورس التسويق الإلكتروني</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--l:#c6ff3d;--n:#0a0c0a}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--n);color:#eef3e6;font-family:'Tajawal',sans-serif;line-height:1.7;overflow-x:hidden}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.s{transform:scale(.88)}.rv.l{transform:translateX(-40px)}.rv.r{transform:translateX(40px)}
+.rv.in{opacity:1;transform:none}
+.wipe{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}.wipe.in{clip-path:inset(0)}
+[data-tilt]{transform-style:preserve-3d;transition:transform .15s;will-change:transform}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv,.wipe{opacity:1;transform:none;clip-path:none;transition:none}}
+
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}.nav b{font:900 26px 'Tajawal';color:var(--l)}.nav a{background:var(--l);color:#0a0c0a;font-weight:900;padding:6px 18px;border-radius:99px;font-size:13px;text-decoration:none}
+.hero{padding:10px 20px 0}.hero .tag{display:inline-block;border:1px solid #c6ff3d66;color:var(--l);border-radius:99px;padding:2px 14px;font-size:12px;font-weight:800}
+.hero h1{font:900 44px/1.12 'Tajawal';margin:12px 0}.hero h1 span{color:var(--l)}.hero p{opacity:.7}
+.ch{margin-top:20px;background:#111611;border:1px solid #2b3a22;border-radius:28px;padding:16px;position:relative}.ch canvas{width:100%;height:190px;display:block}
+.ch .v{position:absolute;top:14px;inset-inline-start:18px;font:900 30px 'Tajawal';color:var(--l)}.ch small{position:absolute;top:50px;inset-inline-start:18px;font-size:11px;opacity:.6}
+.bt{display:block;text-align:center;background:var(--l);color:#0a0c0a;font-weight:900;font-size:18px;padding:16px;border-radius:16px;text-decoration:none;margin-top:16px;box-shadow:0 0 40px #c6ff3d44;animation:gl 2.4s infinite}@keyframes gl{50%{box-shadow:0 0 60px #c6ff3d99}}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:30px 20px 0}.st div{background:#111611;border-radius:18px;padding:14px 4px;text-align:center}.st b{display:block;font:900 26px 'Tajawal';color:var(--l)}.st span{font-size:11px;opacity:.65}
+.sec{padding:56px 20px 0}.sec h2{font:900 32px/1.2 'Tajawal';margin-bottom:6px}.sec h2 span{color:var(--l)}.sec>p{opacity:.65}
+.mod{margin-top:14px}.mod details{background:#111611;border:1px solid #2b3a22;border-radius:18px;padding:14px 16px;margin-bottom:8px}.mod summary{cursor:pointer;font-weight:800;display:flex;justify-content:space-between}.mod summary em{font-style:normal;color:var(--l);font-size:12px}.mod ul{list-style:none;font-size:13px;opacity:.75;margin-top:8px}.mod li::before{content:"▶ ";color:var(--l);font-size:10px}
+.pl{margin-top:16px;border-radius:24px;overflow:hidden;background:#111611;border:1px solid #2b3a22}.pl .sc{height:160px;display:grid;place-items:center;background:radial-gradient(circle,#2b3a22,#0a0c0a);position:relative}.pl .sc i{width:64px;height:64px;border-radius:50%;background:var(--l);display:grid;place-items:center;color:#0a0c0a;font-size:26px;animation:pl 1.8s infinite}@keyframes pl{50%{transform:scale(1.12)}}
+.pl .bar{height:5px;background:#222}.pl .bar b{display:block;height:100%;width:calc(var(--k,0)*100%);background:var(--l)}
+.cl{margin-top:16px;background:#111611;border:1px solid #2b3a22;border-radius:26px;padding:20px}.cl label{display:block;font-size:13px;opacity:.7;margin:8px 0 4px}.cl input[type=range]{width:100%;accent-color:var(--l)}.cl .o{font:900 40px 'Tajawal';color:var(--l)}
+.pr{margin-top:20px;border-radius:30px;padding:24px;background:linear-gradient(135deg,#1c2a10,#0a0c0a);border:1px solid var(--l);text-align:center}.pr s{opacity:.5}.pr b{display:block;font:900 52px 'Tajawal';color:var(--l)}.pr input{width:100%;padding:13px;margin-top:8px;border-radius:12px;border:0;font:500 16px 'Tajawal'}.pr .go{width:100%;margin-top:10px;padding:15px;border:0;border-radius:14px;background:var(--l);color:#0a0c0a;font:900 18px 'Tajawal'}
+.cd{display:flex;justify-content:center;gap:8px;margin:8px 0}.cd div{background:#0008;border-radius:12px;padding:6px 12px}.cd b{display:inline;font-size:22px;color:#fff}.cd span{display:block;font-size:10px;opacity:.6}
+.gu{margin-top:20px;border:1px dashed var(--l);border-radius:22px;padding:16px}
+.rev{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:26px -20px 0;padding:0 20px}.rev div{flex:0 0 80%;scroll-snap-align:center;background:#111611;border-radius:20px;padding:16px;font-size:14px}.rev i{color:#ffc542;font-style:normal}.rev small{opacity:.55;display:block}
+.dm{text-align:center;font-size:11px;opacity:.4;padding:30px 0 90px}
+.sk{position:fixed;bottom:12px;inset-inline:14px;z-index:40;background:var(--l);color:#0a0c0a;border-radius:16px;padding:11px 20px;display:flex;justify-content:space-between;font-weight:900;text-decoration:none;transform:translateY(150%);transition:.4s}.sk.on{transform:none}
+</style></head><body>
+<div class="nav"><b>نمو</b><a href="#o">انضم</a></div>
+<section class="hero"><span class="tag">دفعة جديدة · مقاعد محدودة</span><h1>اتعلم التسويق<br>وابنِ <span>دخل أونلاين</span></h1><p>٦٠ درس تطبيقي من الصفر: إعلانات، محتوى، ومبيعات.</p>
+<div class="ch"><div class="v" id="cv2">٠ ج</div><small>دخل شهري متوسط للطلاب (نموذج)</small><canvas id="cn"></canvas></div><a class="bt" href="#o">ابدأ دلوقتي</a></section>
+<div class="st"><div class="rv"><b data-count="7400" data-suf="+">٠</b><span>طالب</span></div><div class="rv" style="--d:.1s"><b data-count="60" data-suf=" درس">٠</b><span>تطبيقي</span></div><div class="rv" style="--d:.2s"><b data-count="30" data-suf=" يوم">٠</b><span>ضمان استرجاع</span></div></div>
+<section class="sec"><h2 class="rv">ماذا <span>هتتعلم</span></h2><div class="mod"><details open class="rv"><summary>١. أساسيات السوق <em>٨ دروس</em></summary><ul><li>تحديد المنتج والعميل</li><li>دراسة المنافسين</li></ul></details><details class="rv"><summary>٢. إعلانات ميتا وتيك توك <em>١٥ درس</em></summary><ul><li>إنشاء حملات رابحة</li><li>قياس وتحسين النتائج</li></ul></details><details class="rv"><summary>٣. صناعة المحتوى <em>١٢ درس</em></summary><ul><li>فيديوهات قصيرة بتبيع</li></ul></details><details class="rv"><summary>٤. المبيعات والخدمة <em>١٠ دروس</em></summary><ul><li>إغلاق الصفقات عالواتساب</li></ul></details></div><div class="pl rv" data-scrub><div class="sc"><i>▶</i></div><div class="bar"><b></b></div></div></section>
+<section class="sec"><h2 class="rv">احسب <span>دخلك المتوقع</span></h2><div class="cl rv"><label>عدد العملاء شهريا: <b id="cv3">٥</b></label><input type="range" id="cs" min="1" max="30" value="5"><label>متوسط ربحك من العميل: <b id="av">٢٠٠٠</b> ج</label><input type="range" id="as" min="500" max="5000" step="100" value="2000"><div class="o" id="out">١٠٬٠٠٠ ج</div><small style="opacity:.55">حساب توضيحي وليس وعدا بنتيجة</small></div></section>
+<section class="sec"><div class="pr rv" id="o"><span>العرض ينتهي خلال</span><div class="cd"><div><b id="h">٠</b><span>ساعة</span></div><div><b id="m">٠</b><span>دقيقة</span></div><div><b id="s">٠</b><span>ثانية</span></div></div><s>٤٬٩٠٠ ج</s><b>١٬٩٩٠ ج</b><input id="n" placeholder="الاسم"><input id="p" placeholder="الموبايل 01xxxxxxxxx"><button class="go" id="go">سجل الآن على واتساب</button></div><div class="gu rv"><b>ضمان ٣٠ يوم</b><br><span style="font-size:14px;opacity:.75">جرّب الكورس، ولو مش مناسبك بنرجع فلوسك كاملة.</span></div><div class="rev"><div><i>★★★★★</i><p>بدأت بمشروعي وجبت أول عميل في أسبوعين.</p><small>مازن ح. (نموذج)</small></div><div><i>★★★★★</i><p>شرح مبسط وتطبيق عملي.</p><small>رنا م. (نموذج)</small></div></div></section>
+<div class="dm">نموذج تصميم لصفحة هبوط · الأسعار والنتائج تجريبية</div>
+<a class="sk" id="sk" href="#o"><span>كورس نمو · ١٬٩٩٠ ج</span><span>انضم ←</span></a>
+<script>(function(){
+var D='٠١٢٣٤٥٦٧٨٩';window.AR=function(n){return String(n).replace(/\d/g,function(d){return D[d]})};
+window.WA=function(t){window.open('https://wa.me/201064177487?text='+encodeURIComponent(t),'_blank')};
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;e.classList.add('in');io.unobserve(e);
+if(e.hasAttribute('data-count')){var to=+e.getAttribute('data-count'),su=e.getAttribute('data-suf')||'',t0=performance.now(),du=1600;(function f(t){var p=Math.min(1,(t-t0)/du);p=1-Math.pow(1-p,3);e.textContent=AR(Math.round(to*p).toLocaleString('en'))+su;if(p<1)requestAnimationFrame(f)})(t0)}})},{threshold:.15});
+document.querySelectorAll('.rv,.wipe,[data-count]').forEach(function(e){io.observe(e)});
+var T=[].slice.call(document.querySelectorAll('[data-tilt]'));
+T.forEach(function(e){var m=+e.getAttribute('data-tilt')||12;function mv(ev){var r=e.getBoundingClientRect(),p=ev.touches?ev.touches[0]:ev,x=(p.clientX-r.left)/r.width-.5,y=(p.clientY-r.top)/r.height-.5;e.style.transform='perspective(800px) rotateY('+(x*m)+'deg) rotateX('+(-y*m)+'deg)'}function lv(){e.style.transform=''}
+e.addEventListener('pointermove',mv);e.addEventListener('pointerleave',lv);e.addEventListener('touchmove',mv,{passive:true});e.addEventListener('touchend',lv)});
+var P=[].slice.call(document.querySelectorAll('[data-px]')),tick=false;
+function sc(){var h=innerHeight,s=scrollY,m=document.documentElement.scrollHeight-h;document.documentElement.style.setProperty('--sp',(m>0?s/m:0).toFixed(4));
+P.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-200||r.top>h+200)return;var k=+e.getAttribute('data-px'),c=(r.top+r.height/2-h/2);e.style.setProperty('--py',(c*k*-1).toFixed(1)+'px');e.style.setProperty('--pr',(c*k*-.04).toFixed(2)+'deg')});tick=false}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(sc)}},{passive:true});addEventListener('resize',sc);sc();
+})();
+(function(){
+var S=[].slice.call(document.querySelectorAll('[data-scrub]')),Pn=[].slice.call(document.querySelectorAll('.pin')),t=false;
+function cl(x){return Math.max(0,Math.min(1,x))}
+function u(){var h=innerHeight;S.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-100||r.top>h+100)return;e.style.setProperty('--k',cl((h-r.top)/(h+r.height)).toFixed(4))});
+Pn.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-100||r.top>h+100)return;e.style.setProperty('--p',cl(-r.top/(r.height-h)).toFixed(4))});t=false}
+addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});addEventListener('resize',u);u();
+window.SPARK=function(cv,col,n){var c=cv.getContext('2d'),P=[],w,h,dpr=Math.min(2,devicePixelRatio||1);function rs(){w=cv.width=cv.clientWidth*dpr;h=cv.height=cv.clientHeight*dpr}rs();addEventListener('resize',rs);
+function add(x,y,b){P.push({x:x,y:y,vx:(Math.random()-.5)*(b?3:.4)*dpr,vy:(Math.random()-.5)*(b?3:.4)*dpr-.2*dpr,l:1,s:(Math.random()*2+1)*dpr})}
+for(var i=0;i<n;i++)add(Math.random()*w,Math.random()*h);
+function mv(e){var r=cv.getBoundingClientRect(),p=e.touches?e.touches[0]:e,x=(p.clientX-r.left)*dpr,y=(p.clientY-r.top)*dpr;for(var i=0;i<3;i++)add(x,y,1)}
+cv.parentNode.addEventListener('pointermove',mv);cv.parentNode.addEventListener('touchmove',mv,{passive:true});
+var vis=true;new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+(function f(){if(vis){c.clearRect(0,0,w,h);for(var i=P.length-1;i>=0;i--){var p=P[i];p.x+=p.vx;p.y+=p.vy;p.l-=.006;if(p.l<=0){if(P.length>n)P.splice(i,1);else{p.x=Math.random()*w;p.y=Math.random()*h;p.l=1}continue}
+c.globalAlpha=Math.abs(Math.sin(p.l*Math.PI))*.9;c.fillStyle=col;c.beginPath();c.arc(p.x,p.y,p.s,0,7);c.fill()}}requestAnimationFrame(f)})()}
+})();
+
+function g(i){return document.getElementById(i)}
+var cn=g('cn'),c=cn.getContext('2d'),W,H,t0=null,done=0,seen=0;function rs(){W=cn.width=cn.clientWidth*2;H=cn.height=cn.clientHeight*2}rs();
+var pts=[.05,.08,.12,.1,.2,.28,.26,.42,.5,.62,.8,.95];
+function dr(p){c.clearRect(0,0,W,H);c.strokeStyle='#1d2a17';c.lineWidth=1;for(var i=1;i<5;i++){c.beginPath();c.moveTo(0,H*i/5);c.lineTo(W,H*i/5);c.stroke()}
+var n=(pts.length-1)*p,xs=[],ys=[];for(var i=0;i<=Math.floor(n);i++){xs.push(W*(1-i/(pts.length-1)));ys.push(H-H*.08-pts[i]*H*.8)}
+var f=n-Math.floor(n);if(f>0&&Math.floor(n)<pts.length-1){var i=Math.floor(n);xs.push(W*(1-(i+f)/(pts.length-1)));ys.push(H-H*.08-(pts[i]+(pts[i+1]-pts[i])*f)*H*.8)}
+if(xs.length<2)return;var gr=c.createLinearGradient(0,0,0,H);gr.addColorStop(0,'#c6ff3d55');gr.addColorStop(1,'#c6ff3d00');c.beginPath();c.moveTo(xs[0],H);xs.forEach(function(x,i){c.lineTo(x,ys[i])});c.lineTo(xs[xs.length-1],H);c.fillStyle=gr;c.fill();
+c.beginPath();xs.forEach(function(x,i){i?c.lineTo(x,ys[i]):c.moveTo(x,ys[i])});c.strokeStyle='#c6ff3d';c.lineWidth=5;c.lineJoin='round';c.stroke();var lx=xs[xs.length-1],ly=ys[ys.length-1];c.beginPath();c.arc(lx,ly,10,0,7);c.fillStyle='#fff';c.fill()}
+function an(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/2600);p=1-Math.pow(1-p,3);dr(p);g('cv2').textContent=AR(Math.round(p*18000).toLocaleString('en').replace(/,/g,'٬'))+' ج';if(p<1)requestAnimationFrame(an)}requestAnimationFrame(an);
+function oc(){var v=+g('cs').value*+g('as').value;g('cv3').textContent=AR(g('cs').value);g('av').textContent=AR(g('as').value);g('out').textContent=AR(v.toLocaleString('en').replace(/,/g,'٬'))+' ج'}g('cs').oninput=g('as').oninput=oc;oc();
+var T=Date.now()+7*36e5;function tk(){var s=Math.max(0,Math.floor((T-Date.now())/1000));g('h').textContent=AR(Math.floor(s/3600));g('m').textContent=AR(Math.floor(s%3600/60));g('s').textContent=AR(s%60)}tk();setInterval(tk,1000);
+g('go').onclick=function(){var n=g('n').value,p=g('p').value;if(!n||!/^01\d{9}$/.test(p)){alert('اكتب الاسم ورقم موبايل صحيح');return}WA('تسجيل كورس نمو\nالسعر: ١٬٩٩٠ ج\nالاسم: '+n+'\nالموبايل: '+p)};
+var sk=g('sk');addEventListener('scroll',function(){sk.classList.toggle('on',scrollY>innerHeight*.9&&g('o').getBoundingClientRect().top>innerHeight*.7)},{passive:true});
+</script></body></html>

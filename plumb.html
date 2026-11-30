@@ -1,0 +1,83 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سباك السريع | وصلنا في ٣٠ دقيقة</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--b:#0a6cff;--d:#04122e;--y:#ffd21f}
+*{box-sizing:border-box;margin:0;padding:0}body{background:#eaf3ff;color:var(--d);font-family:'Tajawal',sans-serif;line-height:1.7;overflow-x:hidden}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.s{transform:scale(.88)}.rv.l{transform:translateX(-40px)}.rv.r{transform:translateX(40px)}
+.rv.in{opacity:1;transform:none}
+.wipe{clip-path:inset(0 0 100% 0);transition:clip-path 1.1s cubic-bezier(.7,0,.2,1)}.wipe.in{clip-path:inset(0)}
+[data-tilt]{transform-style:preserve-3d;transition:transform .15s;will-change:transform}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.rv,.wipe{opacity:1;transform:none;clip-path:none;transition:none}}
+
+.top{background:var(--y);text-align:center;font-weight:900;font-size:13px;padding:6px}
+.hero{position:relative;background:linear-gradient(#0a6cff,#04122e);color:#fff;padding:30px 20px 90px;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero>*{position:relative}.hero h1{font:900 44px/1.15 'Tajawal'}.hero h1 span{color:var(--y)}.hero p{opacity:.85;margin-top:8px}
+.bt{display:block;text-align:center;background:var(--y);color:var(--d);font-weight:900;font-size:19px;padding:16px;border-radius:16px;text-decoration:none;margin-top:18px;box-shadow:0 8px 0 #b89500;animation:pu 1.8s infinite}@keyframes pu{50%{transform:translateY(3px);box-shadow:0 5px 0 #b89500}}
+.wave{position:absolute;bottom:-1px;left:0;width:200%;height:60px;animation:wv 6s linear infinite}@keyframes wv{to{transform:translateX(-50%)}}
+.pipe{margin:-40px 20px 0;position:relative;background:#fff;border-radius:24px;padding:18px;box-shadow:0 20px 50px #0a6cff33;z-index:2}
+.pipe h3{font:900 20px 'Tajawal'}.tg{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.tg button{padding:9px 14px;border-radius:99px;border:2px solid #cfe2ff;background:#fff;font:800 14px 'Tajawal';color:var(--d)}.tg button.on{background:var(--b);color:#fff;border-color:var(--b)}
+.est{margin-top:12px;font-weight:800}.est b{font:900 34px 'Tajawal';color:var(--b)}
+.pin{height:330vh;position:relative}.stg{position:sticky;top:0;height:100vh;padding:60px 20px 0;display:flex;flex-direction:column;justify-content:center;background:#04122e;color:#fff}
+.stg h2{font:900 30px/1.2 'Tajawal';margin-bottom:12px}.stg h2 span{color:var(--y)}
+.tank{position:relative;height:200px;border:4px solid #fff;border-radius:24px;overflow:hidden;background:#06204d}.tank i{position:absolute;bottom:0;inset-inline:0;height:calc(var(--p,0)*100%);background:linear-gradient(#3b9bff,#0a6cff)}.tank b{position:absolute;inset:0;display:grid;place-items:center;font:900 54px 'Tajawal'}
+.stp{margin-top:14px;font-weight:800;font-size:18px;color:var(--y);min-height:30px}
+.sec{padding:50px 20px 0}.sec h2{font:900 30px/1.2 'Tajawal'}.sec h2 span{color:var(--b)}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}.st div{background:#fff;border-radius:18px;padding:14px 4px;text-align:center}.st b{display:block;font:900 26px 'Tajawal';color:var(--b)}.st span{font-size:11px;opacity:.65}
+.ba{margin-top:16px;position:relative;height:200px;border-radius:24px;overflow:hidden;user-select:none;touch-action:pan-y}.ba div{position:absolute;inset:0;display:grid;place-items:center;font:900 26px 'Tajawal'}.ba .a{background:#7a4b2b;color:#fff}.ba .b2{background:#7fd0ff;color:#04122e;clip-path:inset(0 0 0 calc(100% - var(--x,50%)))}.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0}.ba .h{position:absolute;top:0;bottom:0;right:var(--x,50%);width:4px;background:#fff}
+.f{margin-top:20px;background:#fff;border-radius:26px;padding:20px}.f input,.f select{width:100%;padding:13px;margin-top:8px;border-radius:12px;border:2px solid #cfe2ff;font:500 16px 'Tajawal'}.go{width:100%;margin-top:10px;padding:16px;border:0;border-radius:14px;background:var(--b);color:#fff;font:900 18px 'Tajawal'}
+.rev{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:22px -20px 0;padding:0 20px}.rev div{flex:0 0 80%;scroll-snap-align:center;background:#fff;border-radius:20px;padding:16px;font-size:14px}.rev i{color:#ffa41b;font-style:normal}.rev small{opacity:.55;display:block}
+.dm{text-align:center;font-size:11px;opacity:.45;padding:30px 0 90px}
+.sk{position:fixed;bottom:12px;inset-inline:14px;z-index:40;background:var(--y);color:var(--d);border-radius:16px;padding:12px 20px;display:flex;justify-content:space-between;font-weight:900;text-decoration:none;transform:translateY(150%);transition:.4s}.sk.on{transform:none}
+</style></head><body>
+<div class="top">🔧 خدمة طوارئ ٢٤ ساعة · القاهرة والجيزة</div>
+<section class="hero"><canvas id="bb"></canvas><h1>مية بتنزل؟<br><span>ما تقلقش</span> وصلنا</h1><p>سباك محترف عندك في ٣٠ دقيقة. سعر متفق عليه قبل الشغل.</p><a class="bt" href="#o">اطلب سباك دلوقتي</a><svg class="wave" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30Q150 0 300 30T600 30T900 30T1200 30V60H0Z" fill="#eaf3ff"/></svg></section>
+<div class="pipe rv"><h3>إيه المشكلة؟ ونقدّرلك السعر</h3><div class="tg" id="tg"><button class="on" data-p="150">تسريب مية</button><button data-p="200">سد حوض</button><button data-p="350">تركيب سخان</button><button data-p="250">خلاط وحنفية</button></div><div class="est">التقدير المبدئي: <b id="es">١٥٠ ج</b><br><small style="opacity:.6">السعر النهائي بعد المعاينة، نموذج توضيحي</small></div></div>
+<div class="pin" id="pin"><div class="stg"><h2>بنصلّح <span>من غير كسر</span></h2><div class="tank"><i></i><b id="pc">٠٪</b></div><div class="stp" id="sp"></div></div></div>
+<section class="sec"><h2 class="rv">قبل وبعد <span>الشغل</span></h2><div class="ba rv" id="ba"><div class="a">قبل: تسريب</div><div class="b2">بعد: زي الجديد</div><span class="h"></span><input type="range" id="rg" min="5" max="95" value="50"></div>
+<div class="st"><div class="rv"><b data-count="12000" data-suf="+">٠</b><span>عملية صيانة</span></div><div class="rv"><b data-count="30" data-suf=" د">٠</b><span>متوسط الوصول</span></div><div class="rv"><b data-count="90" data-suf=" يوم">٠</b><span>ضمان</span></div></div>
+<div class="f rv" id="o"><h3 style="font-weight:900">احجز فني</h3><input id="n" placeholder="الاسم"><input id="p" placeholder="الموبايل 01xxxxxxxxx"><input id="a" placeholder="المنطقة والعنوان"><button class="go" id="go">ابعت الطلب على واتساب</button></div>
+<div class="rev"><div><i>★★★★★</i><p>جه في نص ساعة وخلّص من غير فوضى.</p><small>أ. محمود (نموذج)</small></div><div><i>★★★★★</i><p>سعر واضح من الأول.</p><small>م. سلمى (نموذج)</small></div></div></section>
+<div class="dm">نموذج تصميم لصفحة هبوط · الأسعار والتقييمات تجريبية</div>
+<a class="sk" id="sk" href="#o"><span>سباك السريع · ٢٤ ساعة</span><span>اطلب ←</span></a>
+<script>(function(){
+var D='٠١٢٣٤٥٦٧٨٩';window.AR=function(n){return String(n).replace(/\d/g,function(d){return D[d]})};
+window.WA=function(t){window.open('https://wa.me/201064177487?text='+encodeURIComponent(t),'_blank')};
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(!x.isIntersecting)return;var e=x.target;e.classList.add('in');io.unobserve(e);
+if(e.hasAttribute('data-count')){var to=+e.getAttribute('data-count'),su=e.getAttribute('data-suf')||'',t0=performance.now(),du=1600;(function f(t){var p=Math.min(1,(t-t0)/du);p=1-Math.pow(1-p,3);e.textContent=AR(Math.round(to*p).toLocaleString('en'))+su;if(p<1)requestAnimationFrame(f)})(t0)}})},{threshold:.15});
+document.querySelectorAll('.rv,.wipe,[data-count]').forEach(function(e){io.observe(e)});
+var T=[].slice.call(document.querySelectorAll('[data-tilt]'));
+T.forEach(function(e){var m=+e.getAttribute('data-tilt')||12;function mv(ev){var r=e.getBoundingClientRect(),p=ev.touches?ev.touches[0]:ev,x=(p.clientX-r.left)/r.width-.5,y=(p.clientY-r.top)/r.height-.5;e.style.transform='perspective(800px) rotateY('+(x*m)+'deg) rotateX('+(-y*m)+'deg)'}function lv(){e.style.transform=''}
+e.addEventListener('pointermove',mv);e.addEventListener('pointerleave',lv);e.addEventListener('touchmove',mv,{passive:true});e.addEventListener('touchend',lv)});
+var P=[].slice.call(document.querySelectorAll('[data-px]')),tick=false;
+function sc(){var h=innerHeight,s=scrollY,m=document.documentElement.scrollHeight-h;document.documentElement.style.setProperty('--sp',(m>0?s/m:0).toFixed(4));
+P.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-200||r.top>h+200)return;var k=+e.getAttribute('data-px'),c=(r.top+r.height/2-h/2);e.style.setProperty('--py',(c*k*-1).toFixed(1)+'px');e.style.setProperty('--pr',(c*k*-.04).toFixed(2)+'deg')});tick=false}
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(sc)}},{passive:true});addEventListener('resize',sc);sc();
+})();
+(function(){
+var S=[].slice.call(document.querySelectorAll('[data-scrub]')),Pn=[].slice.call(document.querySelectorAll('.pin')),t=false;
+function cl(x){return Math.max(0,Math.min(1,x))}
+function u(){var h=innerHeight;S.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-100||r.top>h+100)return;e.style.setProperty('--k',cl((h-r.top)/(h+r.height)).toFixed(4))});
+Pn.forEach(function(e){var r=e.getBoundingClientRect();if(r.bottom<-100||r.top>h+100)return;e.style.setProperty('--p',cl(-r.top/(r.height-h)).toFixed(4))});t=false}
+addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});addEventListener('resize',u);u();
+window.SPARK=function(cv,col,n){var c=cv.getContext('2d'),P=[],w,h,dpr=Math.min(2,devicePixelRatio||1);function rs(){w=cv.width=cv.clientWidth*dpr;h=cv.height=cv.clientHeight*dpr}rs();addEventListener('resize',rs);
+function add(x,y,b){P.push({x:x,y:y,vx:(Math.random()-.5)*(b?3:.4)*dpr,vy:(Math.random()-.5)*(b?3:.4)*dpr-.2*dpr,l:1,s:(Math.random()*2+1)*dpr})}
+for(var i=0;i<n;i++)add(Math.random()*w,Math.random()*h);
+function mv(e){var r=cv.getBoundingClientRect(),p=e.touches?e.touches[0]:e,x=(p.clientX-r.left)*dpr,y=(p.clientY-r.top)*dpr;for(var i=0;i<3;i++)add(x,y,1)}
+cv.parentNode.addEventListener('pointermove',mv);cv.parentNode.addEventListener('touchmove',mv,{passive:true});
+var vis=true;new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+(function f(){if(vis){c.clearRect(0,0,w,h);for(var i=P.length-1;i>=0;i--){var p=P[i];p.x+=p.vx;p.y+=p.vy;p.l-=.006;if(p.l<=0){if(P.length>n)P.splice(i,1);else{p.x=Math.random()*w;p.y=Math.random()*h;p.l=1}continue}
+c.globalAlpha=Math.abs(Math.sin(p.l*Math.PI))*.9;c.fillStyle=col;c.beginPath();c.arc(p.x,p.y,p.s,0,7);c.fill()}}requestAnimationFrame(f)})()}
+})();
+
+function g(i){return document.getElementById(i)}
+var c=g('bb'),x=c.getContext('2d'),B=[];function rs(){c.width=c.offsetWidth;c.height=c.offsetHeight}rs();for(var i=0;i<26;i++)B.push({x:Math.random()*c.width,y:Math.random()*c.height,r:3+Math.random()*10,s:.4+Math.random()*1.2});
+(function f(){x.clearRect(0,0,c.width,c.height);B.forEach(function(b){b.y-=b.s;if(b.y<-20){b.y=c.height+20;b.x=Math.random()*c.width}x.beginPath();x.arc(b.x,b.y,b.r,0,7);x.strokeStyle='rgba(255,255,255,.5)';x.lineWidth=2;x.stroke()});requestAnimationFrame(f)})();
+var tp=150;g('tg').onclick=function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(y){y.className=''});b.className='on';tp=+b.dataset.p;g('es').textContent=AR(tp)+' ج'};
+var pin=g('pin'),st=['فحص الخط','تحديد التسريب','تغيير القطعة','اختبار الضغط','تم، من غير كسر'];addEventListener('scroll',function(){var p=+getComputedStyle(pin).getPropertyValue('--p')||0;g('pc').textContent=AR(Math.round(p*100))+'٪';g('sp').textContent=p>0.02?st[Math.min(4,Math.floor(p*5))]:''},{passive:true});
+g('rg').oninput=function(){g('ba').style.setProperty('--x',this.value+'%')};
+g('go').onclick=function(){var n=g('n').value,p=g('p').value;if(!n||!/^01\d{9}$/.test(p)){alert('اكتب الاسم ورقم موبايل صحيح');return}WA('طلب سباك\nالمشكلة: '+g('tg').querySelector('.on').textContent+'\nالعنوان: '+g('a').value+'\nالاسم: '+n+'\nالموبايل: '+p)};
+var sk=g('sk');addEventListener('scroll',function(){sk.classList.toggle('on',scrollY>innerHeight*.9&&g('o').getBoundingClientRect().top>innerHeight*.7)},{passive:true});
+</script></body></html>
